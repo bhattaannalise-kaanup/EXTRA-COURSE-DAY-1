@@ -1,0 +1,22 @@
+Extra course day 1
+
+. source /version control 
+ - change : what , when , who
+ - svn , TFs ,Git 
+. git hub 
+ - installation 
+ - use cmd or terminal or powershell or git bash to excute git commands 
+ - git init: we initialized a floder as git repository 
+ - git config : who part  
+     - git config user.name 
+     - git config user.name 
+ - any change ( file add , delete, text content change ) in that folder (git repo ) 
+     - git add --all (stage) : staging changes for commit 
+     - git commit -m "short which describe the change"  
+
+. web basis 
+. static site 
+
+
+
+
