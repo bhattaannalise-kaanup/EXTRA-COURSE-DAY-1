@@ -20,5 +20,6 @@ Extra course day 1
 
 
 class work 
- -add files fwu.txt,fwu.png to the report 
- -commit both the files individually 
+ - add files fwu.txt,fwu.png to the repo and stage & commit the changes  
+ - commit both the files individually 
+ - in same repo ,add new folder "My C lab " , add all C programs that you have so far in this folder .
