@@ -19,4 +19,6 @@ Extra course day 1
 
 
 
-
+class work 
+ -add files fwu.txt,fwu.png to the report 
+ -commit both the files individually 
